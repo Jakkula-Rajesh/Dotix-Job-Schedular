@@ -1,11 +1,3 @@
-# Node
 node_modules/
-
-# Databases
-jobs.db
-
-# Env
 .env
-
-# OS
-.DS_Store
+jobs.db
